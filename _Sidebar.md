@@ -1,1 +1,2 @@
-https://www.[nftstrips](https://www.nftstrips.com/).com/
+
+[nftstrips](https://www.nftstrips.com/)
